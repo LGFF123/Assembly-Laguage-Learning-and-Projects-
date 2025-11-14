@@ -1,0 +1,7 @@
+C:\Project32_VS2022\Debug\Project.exe
+C:\#1 Add two integer Assembly\Debug\Project.exe
+C:\#2 Sub two integer Assembly\Debug\Project.exe
+C:\#3 Multiply both integers Assembly\Debug\Project.exe
+C:\Assmbly snipet for Code praciticing\Debug\Project.exe
+C:\#11 Divide two number and print the quotient and remainder\Debug\Project.exe
+C:\#12 Declare two integere and print thier swapped value\Debug\Project.exe
