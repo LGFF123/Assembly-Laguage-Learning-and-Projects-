@@ -1,5 +1,0 @@
-C:\Project32_VS2022\Debug\Project.exe
-C:\#1 Add two integer Assembly\Debug\Project.exe
-C:\#2 Sub two integer Assembly\Debug\Project.exe
-C:\#4 Lab 2 equation  Assembly Program\Debug\Project.exe
-C:\#5 String printing\Debug\Project.exe
