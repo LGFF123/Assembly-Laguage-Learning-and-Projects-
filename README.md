@@ -1,6 +1,6 @@
 Assembly Language Learning & Projects 🚀
 
-A complete collection of Assembly code examples, learning files, and practical low-level programming projects. This repository showcases my journey of mastering Assembly with clean, documented, and executable examples — perfect for students, beginners, and anyone exploring how computers truly work at the lowest level.
+A complete collection of Assembly code examples, learning files, and practical low-level programming projects. This repository showcases my journey of mastering Assembly with clean, documented, and executable examples perfect for students, beginners, and anyone exploring how computers truly work at the lowest level.
 
 🌟 About This Repository
 
@@ -20,7 +20,7 @@ Great reference for students and self-learners
 
 📁 Repository Structure
 
-Assembly_learning/ — All Assembly programs, practice files, and project code.
+Assembly_learning/  All Assembly programs, practice files, and project code.
 
 More folders and large projects will be added soon.
 
@@ -67,7 +67,7 @@ System-level utilities
 
 Games written fully in Assembly
 
-Stay tuned — this repo will grow into one of the best Assembly learning resources on GitHub.
+Stay tuned  this repo will grow into one of the best Assembly learning resources on GitHub.
 
 🤝 Contribute
 
