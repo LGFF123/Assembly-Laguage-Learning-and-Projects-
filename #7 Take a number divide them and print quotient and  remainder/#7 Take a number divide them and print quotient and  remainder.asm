@@ -20,7 +20,7 @@ call writestring
 call readint 
 
 mov num2,eax
-xor edx,edx
+mov  edx,0
 mov eax,num2              ;For dividing do this 
 mov ebx ,num1 
 
