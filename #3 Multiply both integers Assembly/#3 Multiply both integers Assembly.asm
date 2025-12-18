@@ -6,12 +6,12 @@ b dword 32
 
 
 .code
-Main PROC
+main PROC
 
 mov eax,a
 mov ebx,b
 
-mul b ;
+mul ebx ;
 
 call writeint 
 call readint 
